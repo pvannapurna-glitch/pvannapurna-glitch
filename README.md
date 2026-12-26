@@ -20,15 +20,13 @@ SCSVMV | 2023 – 2027
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, Java, SQL, C (Basics)
+**Programming:** Python, SQL
 
-**Web Technologies:** HTML, CSS, JavaScript, PHP
+**Web Technologies:** HTML
 
-**Cybersecurity:** Ethical Hacking, Web Security, Authentication, IAM, RBAC
+**Cybersecurity:** Ethical Hacking
 
 **Database:** MySQL
-
-**Tools:** Git, GitHub, VS Code, PyCharm, XAMPP
 
 ---
 
